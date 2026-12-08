@@ -15,3 +15,14 @@ venv/
 
 # IDE
 .vscode/
+
+# Virtual environments
+.venv/
+venv/
+
+# Pytest
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
